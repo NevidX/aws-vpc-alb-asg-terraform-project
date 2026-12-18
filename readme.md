@@ -10,6 +10,9 @@ The infrastructure is deployed across two Availability Zones (Multi-AZ)
 
 ![High-Level AWS Architecture](docs/AWS_ALB.png)
 
+<img width="1251" height="698" alt="AWS_ALB" src="https://github.com/user-attachments/assets/c5526da1-bdc2-4c6f-9ee0-ab59b61a8809" />
+
+
 Key Components
 # Networking (VPC Module):
 
