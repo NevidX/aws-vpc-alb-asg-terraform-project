@@ -8,7 +8,7 @@ This project contains Terraform configuration designed to deploy a highly availa
 
 The infrastructure is deployed across two Availability Zones (Multi-AZ)
 
-![High-Level AWS Architecture](docs/AWS_ALB.drawio.png)
+![High-Level AWS Architecture](docs/AWS_ALB.png)
 
 Key Components
 # Networking (VPC Module):
